@@ -6,6 +6,7 @@ It is strongly suggested to use a Pico Zero, it is ridiculously small and you 'l
 This is a minimalistic port for RP2040, it works just fine.
 You'll need 
 * a recent ARM-Clang (see [https://github.com/ARM-software/LLVM-embedded-toolchain-for-Arm](LLVM-embedded-toolchain-for-Arm)
+* rust nightly + arm toolchain
 * The [https://github.com/raspberrypi/pico-sdk](pico-sdk)
 * You'll need to apply a small usb patch on the pico sdk ( lnArduino/mcus/arm_rp2040/tinyUsb/sdk.patch , else it will crash on usb)
 * Edit build_default.make , just leave USE_CLANG=True, USE_RP2040=True
