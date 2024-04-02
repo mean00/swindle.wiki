@@ -1,8 +1,8 @@
 # Welcome to the swindle wiki!
 
 # Debugger
-* Using a [RP2040](./host_rp2040) as debugger
-
+* Building for [RP2040](./host_rp2040) as debugger
+* Building for [CH32V3x](./host_ch32vxx) as debugger
 # Using
 * [Extra swindle](./extra) commands
 
