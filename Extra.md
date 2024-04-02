@@ -10,7 +10,7 @@ where X is the number of wait states. If you run into flashing error, you can tr
 
 `mon fos XX`
 
-with XX = OFF/CM4/RV32
+with XX = OFF/CM4/RV32, the processor you are using. CM3 = cortex M3, RV32 is my port of CH32 freeRTOS, etc..
 This activates freeRTOS task support. You will probably not be able to resume after that
 
 # Listing supported boards
