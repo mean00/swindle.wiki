@@ -24,9 +24,12 @@ Then copy the .uf2 file as usual
 
 ## Update
 
-The GD32/CH32 version are using a bootloader to check fw integrity and perform update over USB
+The GD32/CH32 version are using a bootloader to check fw integrity and perform update over USB.
 You can just flash the relevant bootloader and flash the main program through DFU (it is way faster anyway)
 NB: The CH32 DFU is a bit slow to appear, wait 5sec 
+If the checksum fails, it will go to dfu automatically and the led will blink quickly.
+While running you can send the command one time, it will reboot to dfu. You may have a few seconds and 
+redo it from there.
 
 **GD32**
 
