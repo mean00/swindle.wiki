@@ -16,7 +16,8 @@ The main differences compared to the original BMP are :
 * [Connecting & updating](./Pinout-and-update)
 * [Extra swindle](./extra) commands
 
-# Debugger
-* Building for [RP2040](./host_rp2040) as debugger
-* Building for [CH32V3x](./host_ch32vxx) as debugger
+# Building
+* Building for [RP2040](./host_rp2040) 
+* Building for [GD32F303](./host_gd32f303) 
+* Building for [CH32V3x](./host_ch32vxx) 
 
