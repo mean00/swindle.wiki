@@ -11,6 +11,7 @@ The main differences compared to the original BMP are :
 
 # Using
 * [Basic Usage](./Using(basic))
+* [Connecting & updating](./Pinout-and-update)
 * [Extra swindle](./extra) commands
 
 # Debugger
