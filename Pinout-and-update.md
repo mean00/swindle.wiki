@@ -16,10 +16,11 @@ Then copy the .uf2 file as usual
 # CH32/GD32
 ## Pinout
 
-* SWDIO  : GPIO12
-* SWDCLK : GPIO13
-* RESET  : GPIO11
-* Uart   : GPIO4 (Tx), GPIO5 (RX)
+* SWDIO  : PB8
+* SWDCLK : PB9
+* RESET  : PB6
+* Uart   : PB10 (Tx), PB11 (RX)
+* Voltage: PA0
 
 ## Update
 
