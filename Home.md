@@ -6,6 +6,7 @@ For GD32 and CH32VXX you need a model with 256 kB of flash and 48/64 kB of SRAM.
 The main differences compared to the original BMP are :
 - Build using cmake
 - Gdb interface in rust
+- Compatible with cortexM chips , only SWD
 - Compatible with CH32V3x chips, both as debugger and debugee
 
 # Using
