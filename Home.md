@@ -8,6 +8,7 @@ The main differences compared to the original BMP are :
 - Gdb interface in rust
 - Compatible with cortexM chips , only SWD
 - Compatible with CH32V3x chips, both as debugger and debugee
+- Basic FreeRTOS support
 
 # Using
 * [Basic Usage](./Using(basic))
