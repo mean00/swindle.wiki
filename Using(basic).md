@@ -7,8 +7,11 @@ If you use the udev rules, the links are `/dev/ttyBmpGdb2` for GD32/CH32 and `/d
 
 You can use the cortex debug VS plugin, the setup is the same as for the BMP (except for the CH32Vxx chips)
 
+**IMPORTANT : For RP2040, slowdown the interface using mon ws 5 **
+
 **The minimum gdb setup is (ARM):**
 
+`mon ws 5`   # Needed if you are debugging a RP2040!
 `target extended-remote /dev/ttyBmpGdb2  # Replace by your symlink`
 
 `set confirm off`
