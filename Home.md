@@ -1,9 +1,17 @@
 # Welcome to the swindle wiki!
+# Introduction
+Swindle is a custom port of the great blackmagic probe project.
+It is built on top of lnArduino and can be built for GD32Fxx, CH32V3xx and RP2040 chip
+The main differences compared to the original BMP are :
+- Build using cmake
+- Gdb interface in rust
+- Compatible with CH32V3x chips, both as debugger and debugee
+
+# Using
+* [Basic Usage](./Using(basic))
+* [Extra swindle](./extra) commands
 
 # Debugger
 * Building for [RP2040](./host_rp2040) as debugger
 * Building for [CH32V3x](./host_ch32vxx) as debugger
-# Using
-* [Basic Usage](./Using(basic))
-* [Extra swindle](./extra) commands
 
