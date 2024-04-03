@@ -9,7 +9,9 @@ You'll need
 * rust nightly + arm toolchain
 * update platformConfig.Cmake to point to your toolchain location 
 * Edit build_default.make , just leave 
+
 `  SET(USE_CLANG True CACHE INTERNAL "")    `
+
   `SET(USE_GD32F3        True CACHE INTERNAL "")`
 
 * make build && cd build && cmake .. && make -j 4, you 'll end up with a .elf, .bin and .ck_bin
