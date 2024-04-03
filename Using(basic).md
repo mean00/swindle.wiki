@@ -12,6 +12,7 @@ You can use the cortex debug VS plugin, the setup is the same as for the BMP (ex
 **The minimum gdb setup is (ARM):**
 
 `mon ws 5`   # Needed if you are debugging a RP2040!
+
 `target extended-remote /dev/ttyBmpGdb2  # Replace by your symlink`
 
 `set confirm off`
