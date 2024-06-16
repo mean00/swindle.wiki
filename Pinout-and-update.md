@@ -5,6 +5,10 @@
 * SWDCLK : GPIO13
 * RESET  : GPIO11
 * Uart   : GPIO4 (Tx), GPIO5 (RX)
+* Voltage: GPIO26 (you can connect it to Reset / GPIO11)
+
+/!\ There may be 2 different firmwares (zero and big) the only difference is the pin where the RGB led is connected to
+By default, it is the default one, where the RGB led is connected to GPIO16
 
 ## Update
 you can use a fake dfu command to reboot to mass storage mode
