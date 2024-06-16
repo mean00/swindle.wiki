@@ -12,6 +12,7 @@ The main differences compared to the original BMP are :
 - Can debug cortexM chips (only SWD, no jtag)
 - Can debug CH32V3x RISCV chips (partial support for CH32v2x)
 - Basic FreeRTOS support built-in
+- Basic support for soft breakpoint (breakpoint in RAM). This is very useful for RP2040.
 
 # Using
 * [Install](./Installing)
