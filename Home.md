@@ -14,6 +14,9 @@ The main differences compared to the original BMP are :
 - Basic FreeRTOS support built-in
 - Basic support for soft breakpoint (breakpoint in RAM). This is very useful for RP2040.
 
+![swindle_pic](https://github.com/mean00/swindle/assets/8426909/89c733c6-8ac4-4458-ba40-5937fb6a50b4)
+
+
 # Using
 * [Install](./Installing)
 * [Basic Usage](./Using(basic))
