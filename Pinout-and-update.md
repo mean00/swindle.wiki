@@ -1,4 +1,4 @@
-# RP240 
+# RP240 - Direct
 ## Pinout
 
 * SWDIO  : GPIO12
@@ -10,6 +10,17 @@
 /!\ There may be 2 different firmwares (zero and big) the only difference is the pin where the RGB led is connected to.
 
 By default, the RGB led is connected to GPIO16 (pico zero)
+
+# RP240 - Carrier board
+There is a small pcb in the kicad folder adding voltage translators and a nice JST connector. The pinout is slightly different
+* SWDIO   : GPIO13
+* SWDCLK  : GPIO12
+* SWD_DIR : GPIO11
+* RESET   : GPIO10
+* Uart    : GPIO9 (RX)
+* Voltage: GPIO26 (you can connect it to Reset / GPIO10)
+
+## Pinout
 
 ## Update
 you can use a fake dfu command to reboot to mass storage mode
