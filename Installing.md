@@ -15,6 +15,7 @@ That way, links will be created automatically with fixed names
 ## Install
 
 Copy the correct uf2 file to your RP204/RP2350
+USB Ids: 1D50:6050
 
 ## RP240/RP2350 Pinout
 NB There is a small pcb in the kicad folder adding voltage translators, ARM connector  and a nice JST connector. 
@@ -37,6 +38,9 @@ Then use dfu  to upload the main firmware.
 'sudo dfu-util -d 1d50:6030 -s 0x0004000:leave -D swindle_default_pinout_CH32V3x_144M_CLANG.elf.ck
 _bin'
 
+
+USB Ids: 1D50:6030
+
 ## CH32V3xx Pinout
 
 
@@ -56,6 +60,8 @@ Then use dfu  to upload the main firmware.
 
 'sudo  dfu-util -d 1d50:6030,1d50:6031  -s 0x08002000:leave -D swindle_default_pinout_M4_96M_CLANG
 .elf.ck_bin'
+
+USB Ids: 1D50:6030
 
 ## Pinout
 
