@@ -1,11 +1,13 @@
-# RP2040/RP2350
-## Udev
+
+# Udev
 
 On Linux, copy the content of the udev folder to '/etc/udev/rules.d'
 That way, links will be created automatically with fixed names 
 * /dev/ttySwindleGdbX : Gdb interface 
 * /dev/ttySwindleUartX : Uart or log or RTT
 * /dev/ttySwindleLogX: Log or RTT
+# RP2040/RP2350
+
 
 ## Install
 
