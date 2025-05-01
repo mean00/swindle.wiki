@@ -1,13 +1,58 @@
-# RP2040
+# RP2040/RP2350
+
+## Install
+
+Copy the correct uf2 file to your RP204/RP2350
 Just follow the [Pin out and connection](Pinout-and-update)
 
-# CH32/GD32
+## RP240/RP2350 Pinout
+NB There is a small pcb in the kicad folder adding voltage translators, ARM connector  and a nice JST connector. 
 
-You can use either the custom PCBs available in the kicad folder or use 
-GD32F303/CH32V30x evaluation board.
-Important : you need a model with 256 kB of flash and >=48kB of ram!
+* SWDIO   : GPIO13
+* SWDCLK  : GPIO12
+* SWD_DIR : GPIO11
+* RESET   : GPIO10
+* Uart    : GPIO9 (RX)
+* Voltage: GPIO26 (you can connect it to Reset / GPIO10)
 
-You 'll have to grab the matching bootloader and install it using a SWD/CH32 tool.
-When done, upon reboot it will go straight to DFU (the led will blink quickly) and you can install the main firmware over USB
-see [Pin out and connection](Pinout-and-update)
+# CH32V3xx
+
+## Install 
+
+Install the bootloader using another swindle or the WCH debug tool, then reset the board.
+The Led will blink quickly to notify it entered DFU (or not depening to which pin the LED is connected)
+Then use dfu  to upload the main firmware.
+
+'sudo dfu-util -d 1d50:6030 -s 0x0004000:leave -D swindle_default_pinout_CH32V3x_144M_CLANG.elf.ck
+_bin'
+
+## CH32V3xx Pinout
+
+
+* SWDIO  : PB8
+* SWDCLK : PB9
+* RESET  : PB6
+* Uart   : PB10 (Tx), PB11 (RX)
+* Voltage: PA0
+
+# GD32F303RCT6
+
+## Install 
+
+Install the bootloader using another swindle or another tool (openOcd, BMP, ...), then reset the board.
+The Led will blink quickly to notify it entered DFU (or not depening to which pin the LED is connected)
+Then use dfu  to upload the main firmware.
+
+'sudo  dfu-util -d 1d50:6030,1d50:6031  -s 0x08002000:leave -D swindle_default_pinout_M4_96M_CLANG
+.elf.ck_bin'
+
+## Pinout
+
+* SWDIO  : PB8
+* SWDCLK : PB9
+* RESET  : PB6
+* Uart   : PB10 (Tx), PB11 (RX)
+* Voltage: PA0
+
+
 
