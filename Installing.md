@@ -2,13 +2,14 @@
 # Udev
 
 On Linux, copy the content of the udev folder to '/etc/udev/rules.d'
+then 'sudo  udevadm control --reload-rules && sudo udevadm trigger'
+
 That way, links will be created automatically with fixed names 
 * /dev/ttySwindleGdbX : Gdb interface 
 * /dev/ttySwindleUartX : Uart or log or RTT
-* /dev/ttySwindleLogX: Log or RTT
+* /dev/ttySwindleLogX: Log or RTT (RP2xx only)
+
 # RP2040/RP2350
-
-
 ## Install
 
 Copy the correct uf2 file to your RP204/RP2350
