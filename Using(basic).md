@@ -18,6 +18,7 @@ There are some  extra commands available :
 * mon redirect 1 : redirect internal logs to the log channel
 
 # example vscode/cortexm-debug configuration (Arm)
+```
 {
               "name": "Arm-attach",
               "cwd": "${workspaceFolder}",
@@ -30,3 +31,4 @@ There are some  extra commands available :
               "BMPGDBSerialPort" : "/dev/ttySwindleGdb3", // ttySwindleGdb4 for RP2040/RP2350
               "runToMain": true,
           },
+```
