@@ -15,7 +15,6 @@ That way, links will be created automatically with fixed names
 ## Install
 
 Copy the correct uf2 file to your RP204/RP2350
-Just follow the [Pin out and connection](Pinout-and-update)
 
 ## RP240/RP2350 Pinout
 NB There is a small pcb in the kicad folder adding voltage translators, ARM connector  and a nice JST connector. 
