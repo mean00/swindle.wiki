@@ -15,6 +15,7 @@ That way, links will be created automatically with fixed names
 ## Install
 
 Copy the correct uf2 file to your RP204/RP2350
+
 USB Ids: 1D50:6050
 
 ## RP240/RP2350 Pinout
