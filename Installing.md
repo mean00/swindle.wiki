@@ -31,7 +31,7 @@ NB There is a small pcb in the kicad folder adding voltage translators, ARM conn
 ## Install 
 
 Install the bootloader using another swindle or the WCH debug tool, then reset the board.
-The Led will blink quickly to notify it entered DFU (or not depening to which pin the LED is connected)
+The Led will blink quickly to notify it entered DFU (or not depending to which pin the LED is connected)
 Then use dfu  to upload the main firmware.
 
 'sudo dfu-util -d 1d50:6030 -s 0x0004000:leave -D swindle_default_pinout_CH32V3x_144M_CLANG.elf.ck
@@ -51,7 +51,7 @@ _bin'
 ## Install 
 
 Install the bootloader using another swindle or another tool (openOcd, BMP, ...), then reset the board.
-The Led will blink quickly to notify it entered DFU (or not depening to which pin the LED is connected)
+The Led will blink quickly to notify it entered DFU (or not depending to which pin the LED is connected)
 Then use dfu  to upload the main firmware.
 
 'sudo  dfu-util -d 1d50:6030,1d50:6031  -s 0x08002000:leave -D swindle_default_pinout_M4_96M_CLANG
