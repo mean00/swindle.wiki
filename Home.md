@@ -16,7 +16,7 @@ The main differences compared to the original BMP are :
 ![swindle_pic](https://github.com/mean00/swindle/assets/8426909/89c733c6-8ac4-4458-ba40-5937fb6a50b4)
 
 
-# Using
+# Summary
 * [Install](./Installing)
 * [Using](./Using(basic))
 
