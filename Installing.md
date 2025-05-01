@@ -2,7 +2,7 @@
 # Udev
 
 On Linux, copy the content of the udev folder to '/etc/udev/rules.d'
-then 'sudo  udevadm control --reload-rules && sudo udevadm trigger'
+then `sudo  udevadm control --reload-rules && sudo udevadm trigger`
 
 That way, links will be created automatically with fixed names 
 * /dev/ttySwindleGdbX : Gdb interface 
