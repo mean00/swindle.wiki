@@ -20,15 +20,46 @@ There are some  extra commands available :
 # example vscode/cortexm-debug configuration (Arm)
 ```
 {
-              "name": "Arm-attach",
+              "name": "Arm",
               "cwd": "${workspaceFolder}",
               "executable": "build/demo.elf",
-              "request": "attach",
+              "request": "launch",
               "type": "cortex-debug",
               "runToEntryPoint": "main",
               "servertype": "bmp",
               "interface": "swd",
+              "gdbPath" : "xxxxxxxxxxxxxxxx/arm-none-eabi-gdb",
               "BMPGDBSerialPort" : "/dev/ttySwindleGdb3", // ttySwindleGdb4 for RP2040/RP2350
               "runToMain": true,
           },
 ```
+
+# example vscodeconfiguration (CH32V3xx)
+```
+ {
+  {
+            "name": "RISCV",
+            "type": "gdb",
+            "request": "launch",
+            "cwd": "${workspaceRoot}",
+            "target": "${workspaceRoot}/build/demo.elf",
+            "gdbpath" : "/riscv/tools8/bin/riscv-none-elf-gdb",   
+            "breakAfterReset"      : "true",           
+            "autorun": [        
+            "target extended-remote : "/dev/ttySwindleGdb3", // ttySwindleGdb4 for RP2040/RP2350
+            "set confirm off",
+            "set mem inaccessible-by-default off",
+            "set  architecture riscv:rv32",
+            "set remotetimeout unlimited",    
+            "mon reset",
+            "monitor fq 1500k",// this is the maximum speed !
+            "mon rvswdp_scan",
+            "attach 1",
+            "load ",    
+            "compare-sections",            
+            "hb deadEnd ",               
+            "hb main"           
+            ],
+         },
+
+````
