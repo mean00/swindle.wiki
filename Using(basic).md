@@ -1,12 +1,16 @@
 The usage is similar to the blackmagic probe.
 
-i.e. for arm
-`mon swdp_scan`
-`attach 1`
+i.e. for arm:
+```
+mon swdp_scan
+attach 1
+```
 
-for ch32v3xx
-`mon rvswdp_scan`
-`attach 1`
+for ch32v3xx:
+```
+mon rvswdp_scan
+attach 1
+```
 
 There are some  extra commands available :
 * mon frequency XXXk : set the debug link speed. Dont go over 1000k to debug a CH32V3!!
