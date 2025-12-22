@@ -28,7 +28,7 @@ NB There is a small pcb in the kicad folder adding voltage translators, ARM conn
 * Uart    : GPIO9 (RX)
 * Voltage: GPIO26 (you can connect it to Reset / GPIO10)
 
-# CH32V303RCT6 (or V30x with 256 kbFlash/48kB ram)
+# CH32V303RCT6 - USB (or V30x with 256 kbFlash/48kB ram)
 
 ## Install 
 
@@ -41,6 +41,16 @@ _bin'
 
 
 USB Ids: 1D50:6030
+
+# CH32V307 - Ethernet (Eval board)
+
+## Install 
+
+There is not bootloader for that version. You have to directly flash the executable using a wch-link or another swindle
+The board will fetch it's ip address over DHCP and map the following ports :
+- 2000: Gdb port
+- 2001: RTT / Log port
+
 
 ## CH32V3xx Pinout
 
