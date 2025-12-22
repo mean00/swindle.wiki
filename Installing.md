@@ -29,7 +29,7 @@ NB There is a small pcb in the kicad folder adding voltage translators, ARM conn
 * Voltage: GPIO26 (you can connect it to Reset / GPIO10)
 
 # CH32V3xx
-##CH32V303RCT6 - USB (or V30x with 256 kbFlash/48kB ram)
+##  USB (V30x with 256 kbFlash/48kB ram)
 
 ### Install 
 
