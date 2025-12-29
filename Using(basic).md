@@ -21,7 +21,7 @@ There are some  extra commands available :
 * mon rtt auto : activate and enable automatic configuration
 * mon redirect 1 : redirect internal logs to the log channel
 
-#Vscode/Arm
+# Vscode/Arm
  example vscode/cortexm-debug configuration (Arm)
 ```
 {
@@ -39,7 +39,7 @@ There are some  extra commands available :
           },
 ```
 
-#Vscode/Riscv (CH32)
+# Vscode/Riscv (CH32)
  example vscodeconfiguration (CH32V3xx)
 ```
  {
