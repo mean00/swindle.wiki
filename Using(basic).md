@@ -21,7 +21,8 @@ There are some  extra commands available :
 * mon rtt auto : activate and enable automatic configuration
 * mon redirect 1 : redirect internal logs to the log channel
 
-# example vscode/cortexm-debug configuration (Arm)
+#Vscode/Arm
+ example vscode/cortexm-debug configuration (Arm)
 ```
 {
               "name": "Arm",
@@ -38,7 +39,8 @@ There are some  extra commands available :
           },
 ```
 
-# example vscodeconfiguration (CH32V3xx)
+#Vscode/Riscv (CH32)
+ example vscodeconfiguration (CH32V3xx)
 ```
  {
   {
@@ -67,11 +69,11 @@ There are some  extra commands available :
          },
 
 ````
-## RTT Support
+# RTT Support
 ``mon rtt enable``
 That's it, the output will be dumped into the 2nd (GD32) or 3rd (CH32/RP2040) ACM
 
-## Networked version (CH32V307)
+# Networked version (CH32V307)
 There is not bootloader with that version. You need to have the Ethernet cable plugged in at boot.
 Then : 
 - Gdb Port : 2000
