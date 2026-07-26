@@ -65,7 +65,8 @@ The board will fetch it's ip address over DHCP and map the following ports :
 
 ## Install 
 
-Install the bootloader using another swindle or another tool (openOcd, BMP, ...), then reset the board.
+Install the bootloader using another swindle or another tool (openOcd, BMP, ...).
+I would recomment [CHISP-Flasher](https://github.com/jarczakpawel/CHISP-Flasher) then reset the board.
 The Led will blink quickly to notify it entered DFU (or not depending to which pin the LED is connected)
 Then use dfu  to upload the main firmware.
 
